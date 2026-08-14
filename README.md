@@ -5,7 +5,6 @@ Dominio asignado: **Droguería - Minimercado** (catálogo de productos con nombr
 ## Cómo ejecutar
 
 ```bash
-cd starter
 pnpm install
 pnpm start
 ```
